@@ -3,280 +3,500 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Max Social Solution — Digital Marketing & Paid Media Agency</title>
-  <meta name="description" content="Max Social Solution is a full-service digital marketing and paid media agency in Bangladesh specializing in TikTok Ads, Google Ads, Meta Ads, and brand growth." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <title>Max Social Solution — Verified Ad Agency &amp; Proposal Studio</title>
+  <meta name="description" content="Max Social Solution is a verified digital advertising agency in Bangladesh crafting data-backed Ad Proposals for TikTok Ads, Google Ads, and Meta." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">MS</span>
-        <span class="brand-text">Max Social Solution</span>
+  <!-- Sticky Apple visionOS-style Local Pill Navigation -->
+  <header class="localnav-wrapper" id="top-nav">
+    <div class="localnav-inner">
+      <a href="#welcome" class="localnav-brand">
+        <img src="assets/logo.jpg" alt="Max Social Solution" class="brand-logo" />
+        <span>Max Social Solution</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#process">Process</a>
-        <a href="#contact" class="btn btn-sm">Contact Us</a>
+
+      <nav class="localnav-pills" aria-label="Section Navigation">
+        <a href="#welcome" class="localnav-link localnav-link-current" data-nav="welcome">Overview</a>
+        <a href="#highlights" class="localnav-link" data-nav="highlights">Proposals</a>
+        <a href="#intelligence" class="localnav-link localnav-glow" data-nav="intelligence">Ad Studio</a>
+        <a href="#platforms" class="localnav-link" data-nav="platforms">Platforms</a>
+        <a href="#verified" class="localnav-link" data-nav="verified">Verified</a>
+        <a href="#contact" class="localnav-link" data-nav="contact">Request Proposal</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="badge">Registered Digital Marketing Agency • Bangladesh</span>
-          <h1>Performance-Driven Social &amp; Paid Media Growth</h1>
-          <p class="lead">
-            Max Social Solution helps businesses scale profitably through data-backed TikTok Ads,
-            Google Ads, Meta campaigns, and conversion-focused creative strategy.
-          </p>
-          <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Start a Campaign</a>
-            <a href="#services" class="btn btn-outline">Explore Services</a>
+    <!-- 1. SECTION WELCOME (Theme Dark #000000) -->
+    <section id="welcome" class="section-welcome theme-dark" data-anim-scroll-group="Welcome">
+      <div class="ambient-orb orb-blue" aria-hidden="true"></div>
+      <div class="ambient-orb orb-violet" aria-hidden="true"></div>
+
+      <div class="container welcome-inner">
+        <div class="reveal-stagger">
+          <div class="eyebrow-pill">
+            <span class="iridescent-dot"></span>
+            <span>Verified Ad Agency • Bangladesh</span>
           </div>
-          <div class="hero-stats">
-            <div>
-              <strong>Multi-Platform</strong>
-              <span>TikTok, Google &amp; Meta</span>
-            </div>
-            <div>
-              <strong>ROI Focused</strong>
-              <span>Full-Funnel Tracking</span>
-            </div>
-            <div>
-              <strong>Verified Entity</strong>
-              <span>Bangladesh Registered</span>
-            </div>
+          <h1 class="welcome-title">
+            Ad Proposals.<br />
+            <span class="title-gradient">Engineered to Scale.</span>
+          </h1>
+          <p class="welcome-sub">
+            Max Social Solution builds compliant, high-ROAS advertising proposals and full-funnel
+            media campaigns across TikTok Ads, Google Ads, and Meta.
+          </p>
+          <div class="welcome-actions">
+            <a href="#contact" class="pill-cta pill-cta-primary">Request Ad Proposal</a>
+            <a href="#highlights" class="pill-cta pill-cta-glass">Explore Blueprint</a>
           </div>
         </div>
 
-        <div class="hero-card">
-          <div class="card-header">
-            <span class="dot"></span>
-            <span>Agency Capabilities</span>
+        <!-- Floating Spatial Glass Proposal Window -->
+        <div class="spatial-window reveal-tween" data-anim-tween>
+          <div class="spatial-window-bar">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-label">Proposal Deck • Q1 Growth Architecture</span>
+            <span class="window-badge">Verified Entity</span>
           </div>
-          <ul class="capability-list">
-            <li>
-              <strong>TikTok &amp; Short-Form Video Ads</strong>
-              <span>Spark Ads, conversion campaigns &amp; creator-style creatives</span>
-            </li>
-            <li>
-              <strong>Google Search &amp; Performance Max</strong>
-              <span>High-intent keyword capture &amp; MCC account management</span>
-            </li>
-            <li>
-              <strong>Meta &amp; Social Media Management</strong>
-              <span>Audience segmentation, retargeting &amp; brand positioning</span>
-            </li>
-            <li>
-              <strong>Analytics &amp; Attribution</strong>
-              <span>Pixel/Conversion API setup &amp; weekly ROAS reporting</span>
-            </li>
-          </ul>
+          <div class="spatial-hero-media">
+            <img src="assets/hero-spatial.jpg" alt="Max Social Solution Spatial Ad Proposal Preview" />
+          </div>
+          <div class="spatial-window-body">
+            <div class="metric-tile">
+              <span class="metric-label">Primary Channels</span>
+              <strong class="metric-value">TikTok • Google • Meta</strong>
+              <span class="metric-sub">Full-funnel media buying</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-label">Google MCC ID</span>
+              <strong class="metric-value">424-222-9358</strong>
+              <span class="metric-sub">Active Manager Account</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-label">Registration</span>
+              <strong class="metric-value">BIN 007384693-1305</strong>
+              <span class="metric-sub">Trade Licence #1731821830</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="services" class="section">
+    <!-- 2. SECTION HIGHLIGHTS (#000000 -> #1d1d1f 144px gradient) -->
+    <section id="highlights" class="section-highlights theme-dark" data-anim-scroll-group="Highlights">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">What We Do</span>
-          <h2>End-to-End Digital Advertising Services</h2>
-          <p>Structured media buying and creative execution built for measurable business outcomes.</p>
+        <div class="section-header reveal-stagger">
+          <p class="section-eyebrow">Proposal Architecture</p>
+          <h2 class="section-headline">Explore what’s inside every Max Social Solution proposal.</h2>
         </div>
 
-        <div class="grid-3">
-          <article class="service-card">
-            <div class="icon-box">01</div>
-            <h3>TikTok Ads Management</h3>
-            <p>
-              Full-funnel TikTok Business Center setup, pixel integration, creative testing, and
-              daily campaign optimization for e-commerce and lead generation.
-            </p>
-          </article>
-          <article class="service-card">
-            <div class="icon-box">02</div>
-            <h3>Google Ads &amp; Search</h3>
-            <p>
-              Structured Search, Display, and YouTube campaigns managed under Google Ads Manager
-              (MCC) with transparent conversion tracking.
-            </p>
-          </article>
-          <article class="service-card">
-            <div class="icon-box">03</div>
-            <h3>Social Media Strategy</h3>
-            <p>
-              Consistent brand voice, content calendars, and community growth across Facebook,
-              Instagram, and TikTok.
-            </p>
-          </article>
-          <article class="service-card">
-            <div class="icon-box">04</div>
-            <h3>Creative Production</h3>
-            <p>
-              Scroll-stopping ad visuals, hooks, and copywriting engineered to improve click-through
-              rate and lower acquisition cost.
-            </p>
-          </article>
-          <article class="service-card">
-            <div class="icon-box">05</div>
-            <h3>Conversion Tracking</h3>
-            <p>
-              Accurate event tracking via Google Tag Manager, GA4, Meta Pixel, and TikTok Events API.
-            </p>
-          </article>
-          <article class="service-card">
-            <div class="icon-box">06</div>
-            <h3>Brand Consulting</h3>
-            <p>
-              Market research, landing page optimization, and media budget allocation tailored to
-              local and international markets.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
+        <!-- MediaCardGallery (Apple visionOS-style 4-slide interactive gallery + floating pill bar) -->
+        <div class="media-gallery" id="proposal-gallery">
+          <div class="media-stage">
+            <article class="media-slide is-active" data-slide="0">
+              <div class="slide-visual slide-grad-1">
+                <div class="slide-glass-tag">01 / TikTok Ads Proposal</div>
+                <h3>Short-Form Video &amp; Spark Ads Blueprint</h3>
+                <p>
+                  Dedicated TikTok Business Center setup, Events API pixel architecture, 3-hook
+                  creative testing matrix, and daily CPA optimization.
+                </p>
+                <div class="slide-chips">
+                  <span>Spark Ads</span>
+                  <span>TikTok Pixel + API</span>
+                  <span>Creator Testing</span>
+                </div>
+              </div>
+            </article>
 
-    <section id="about" class="section section-alt">
-      <div class="container about-grid">
-        <div>
-          <span class="eyebrow">About Us</span>
-          <h2>Built on Transparency &amp; Measurable Results</h2>
-          <p>
-            <strong>Max Social Solution</strong> is a registered proprietorship digital marketing
-            agency operating from Sunamganj, Bangladesh, led by proprietor <strong>Md Ziarul</strong>.
-            We partner with growing brands to plan, launch, and scale compliant advertising campaigns
-            across major global ad platforms.
-          </p>
-          <p>
-            Every client engagement is backed by clear reporting, direct communication, and strict
-            adherence to platform advertising policies.
-          </p>
-        </div>
+            <article class="media-slide" data-slide="1">
+              <div class="slide-visual slide-grad-2">
+                <div class="slide-glass-tag">02 / Google Ads MCC</div>
+                <h3>High-Intent Search &amp; Performance Max</h3>
+                <p>
+                  Managed under our verified Google Ads Manager Account (424-222-9358) with exact
+                  intent keyword sculpting, negative lists, and GA4 attribution.
+                </p>
+                <div class="slide-chips">
+                  <span>Search Campaigns</span>
+                  <span>Performance Max</span>
+                  <span>GA4 + GTM</span>
+                </div>
+              </div>
+            </article>
 
-        <div class="info-box">
-          <h3>Official Business Profile</h3>
-          <dl class="profile-dl">
-            <div>
-              <dt>Legal Business Name</dt>
-              <dd>Max Social Solution</dd>
+            <article class="media-slide" data-slide="2">
+              <div class="slide-visual slide-grad-3">
+                <div class="slide-glass-tag">03 / Meta Full-Funnel</div>
+                <h3>Audience Segmentation &amp; Dynamic Retargeting</h3>
+                <p>
+                  Structured TOF/MOF/BOF campaign architecture pairing broad algorithmic targeting
+                  with high-converting retargeting sequences.
+                </p>
+                <div class="slide-chips">
+                  <span>Conversions API</span>
+                  <span>Lookalike Scaling</span>
+                  <span>ROAS Tracking</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="media-slide" data-slide="3">
+              <div class="slide-visual slide-grad-4">
+                <div class="slide-glass-tag">04 / Compliance &amp; Audit</div>
+                <h3>Policy-First Ad Account Protection</h3>
+                <p>
+                  Every proposal includes landing-page compliance checks, verified business
+                  documentation alignment, and transparent weekly reporting.
+                </p>
+                <div class="slide-chips">
+                  <span>Advertiser Verified</span>
+                  <span>Policy Audit</span>
+                  <span>Live Reporting</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Circular Paddle Arrows -->
+          <button class="paddlenav-arrow paddlenav-prev" id="gallery-prev" aria-label="Previous slide">&#8249;</button>
+          <button class="paddlenav-arrow paddlenav-next" id="gallery-next" aria-label="Next slide">&#8250;</button>
+
+          <!-- Floating Pill Control Bar (.all-access-pass__background) -->
+          <div class="gallery-controls-wrap">
+            <div class="all-access-pass">
+              <button class="play-pause-btn" id="gallery-toggle" aria-label="Pause slideshow" title="Play / Pause">
+                <span class="pause-icon">❚❚</span>
+              </button>
+              <div class="dotnav" role="tablist" aria-label="Proposal slides">
+                <button class="dotnav-item is-active" data-index="0" aria-label="Slide 1"></button>
+                <button class="dotnav-item" data-index="1" aria-label="Slide 2"></button>
+                <button class="dotnav-item" data-index="2" aria-label="Slide 3"></button>
+                <button class="dotnav-item" data-index="3" aria-label="Slide 4"></button>
+              </div>
             </div>
-            <div>
-              <dt>Proprietor</dt>
-              <dd>Md Ziarul</dd>
-            </div>
-            <div>
-              <dt>Business Type</dt>
-              <dd>Individual (Proprietorship)</dd>
-            </div>
-            <div>
-              <dt>Trade Licence No.</dt>
-              <dd>1731821830</dd>
-            </div>
-            <div>
-              <dt>BIN / VAT Reg.</dt>
-              <dd>007384693-1305</dd>
-            </div>
-            <div>
-              <dt>Registered Address</dt>
-              <dd>Sreeramsee, Sriramsi-3065, Jagannathpur, Sunamganj, Bangladesh</dd>
-            </div>
-          </dl>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="process" class="section section-dark">
+    <!-- 3. SECTION CREATIVE INTELLIGENCE (#1d1d1f Dark Section + CaptionTileGallery) -->
+    <section id="intelligence" class="section-intelligence theme-dark" data-anim-scroll-group="Intelligence">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">How We Work</span>
-          <h2>Simple, Transparent Workflow</h2>
+        <div class="section-header reveal-stagger">
+          <p class="section-eyebrow">Ad Proposal Studio</p>
+          <h2 class="section-headline">Precision media planning. Built for measurable return.</h2>
+          <p class="section-lead-dark">
+            Each proposal is tailored to your unit economics, creative velocity, and platform compliance.
+          </p>
         </div>
-        <div class="grid-3">
-          <div class="step-card">
-            <span class="step-num">Step 1</span>
-            <h3>Audit &amp; Strategy</h3>
-            <p>We review your offer, target audience, and tracking setup to build a clear media plan.</p>
+
+        <div class="studio-banner reveal-tween" data-anim-tween>
+          <img src="assets/studio-showcase.jpg" alt="Max Social Solution Creative Ad Studio Showcase" />
+        </div>
+
+        <!-- Horizontal CaptionTileGallery (Alternating Wide 696px & Compact 372px tiles) -->
+        <div class="caption-gallery-wrap">
+          <div class="caption-tile-set" id="caption-carousel">
+            <article class="caption-tile tile-wide tile-rounded reveal-stagger">
+              <div class="tile-visual-accent accent-cyan">
+                <span class="tile-kicker">01 • Creative Strategy</span>
+                <h3>3-Second Hook &amp; Retention Matrix</h3>
+              </div>
+              <p class="caption-text">
+                <strong>Scroll-stopping ad concepts.</strong> We map 3–5 distinct visual hooks per
+                product angle so your TikTok and Meta campaigns beat creative fatigue before it starts.
+              </p>
+            </article>
+
+            <article class="caption-tile tile-compact tile-rounded reveal-stagger">
+              <div class="tile-visual-accent accent-indigo">
+                <span class="tile-kicker">02 • Tracking</span>
+                <h3>Clean Attribution</h3>
+              </div>
+              <p class="caption-text">
+                <strong>Server-side accuracy.</strong> TikTok Events API, Meta CAPI, and GA4
+                configured before your first dollar is spent.
+              </p>
+            </article>
+
+            <article class="caption-tile tile-wide tile-rounded reveal-stagger">
+              <div class="tile-visual-accent accent-emerald">
+                <span class="tile-kicker">03 • Budget Modeling</span>
+                <h3>Phased Testing-to-Scaling Allocation</h3>
+              </div>
+              <p class="caption-text">
+                <strong>Zero wasted ad spend.</strong> Clear 30/60/90-day budget splits between
+                prospecting tests, proven winners, and high-margin retargeting pools.
+              </p>
+            </article>
+
+            <article class="caption-tile tile-compact tile-rounded reveal-stagger">
+              <div class="tile-visual-accent accent-amber">
+                <span class="tile-kicker">04 • Governance</span>
+                <h3>Verified Agency</h3>
+              </div>
+              <p class="caption-text">
+                <strong>Registered in Bangladesh.</strong> Full legal documentation for smooth
+                ad account and advertiser verification.
+              </p>
+            </article>
           </div>
-          <div class="step-card">
-            <span class="step-num">Step 2</span>
-            <h3>Launch &amp; Testing</h3>
-            <p>We deploy structured campaigns with multiple creative angles and clean attribution.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">Step 3</span>
-            <h3>Optimize &amp; Scale</h3>
-            <p>We double down on winning audiences and creatives while cutting wasted ad spend.</p>
+
+          <div class="carousel-paddles">
+            <button class="paddlenav-arrow" id="carousel-prev" aria-label="Scroll left">&#8249;</button>
+            <button class="paddlenav-arrow" id="carousel-next" aria-label="Scroll right">&#8250;</button>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section section-alt">
-      <div class="container contact-grid">
-        <div>
-          <span class="eyebrow">Get In Touch</span>
-          <h2>Ready to Grow Your Brand?</h2>
-          <p>Reach out to discuss campaign management, media buying, or agency partnerships.</p>
-          <ul class="contact-list">
-            <li><strong>Business Name:</strong> Max Social Solution</li>
-            <li><strong>Address:</strong> Sreeramsee, Sriramsi-3065, Jagannathpur, Sunamganj, Bangladesh</li>
-            <li><strong>Phone:</strong> <a href="tel:+8801756492480">+880 1756-492480</a></li>
-            <li><strong>Email:</strong> <a href="mailto:mdziarul3939@gmail.com">mdziarul3939@gmail.com</a></li>
-            <li><strong>Hours:</strong> Saturday – Thursday, 10:00 AM – 7:00 PM (BST)</li>
-          </ul>
+    <!-- 4. LIGHT SECTION: INTERACTIVE AD PROPOSAL BUILDER (#f5f5f7) -->
+    <section id="platforms" class="section-light background-alt" data-anim-scroll-group="Platforms">
+      <div class="container">
+        <div class="section-header reveal-stagger">
+          <p class="section-eyebrow-light">Interactive Proposal Preview</p>
+          <h2 class="section-headline-light">Choose your growth channel. Preview your proposal.</h2>
+          <p class="section-lead-light">
+            Select a platform below to inspect the deliverables, tracking stack, and timeline included in our agency proposals.
+          </p>
         </div>
 
-        <form class="contact-form" action="mailto:mdziarul3939@gmail.com" method="post" enctype="text/plain">
-          <label>
-            <span>Your Name</span>
-            <input type="text" name="name" placeholder="Enter your name" required />
-          </label>
-          <label>
-            <span>Email Address</span>
-            <input type="email" name="email" placeholder="you@company.com" required />
-          </label>
-          <label>
-            <span>Service Interested In</span>
-            <select name="service">
-              <option>TikTok Ads Management</option>
-              <option>Google Ads Management</option>
-              <option>Meta &amp; Social Media Marketing</option>
-              <option>Full-Funnel Growth Package</option>
-            </select>
-          </label>
-          <label>
-            <span>Message</span>
-            <textarea name="message" rows="4" placeholder="Tell us about your business goals..." required></textarea>
-          </label>
-          <button type="submit" class="btn btn-primary">Send Inquiry</button>
-        </form>
+        <div class="proposal-switcher reveal-tween" data-anim-tween>
+          <div class="switcher-tabs" role="tablist" aria-label="Platform Proposals">
+            <button class="switcher-tab is-active" data-platform="tiktok">TikTok Ads Proposal</button>
+            <button class="switcher-tab" data-platform="google">Google Ads Proposal</button>
+            <button class="switcher-tab" data-platform="meta">Meta Ads Proposal</button>
+          </div>
+
+          <div class="switcher-panel" id="platform-panel">
+            <div class="panel-main">
+              <span class="panel-tag" id="panel-tag">TikTok Business Center • Verified</span>
+              <h3 id="panel-title">TikTok Growth &amp; Spark Ads Proposal</h3>
+              <p id="panel-desc">
+                Designed for brands seeking rapid customer acquisition through native short-form video ads, creator whitelisting, and conversion-optimized landing pages.
+              </p>
+              <ul class="panel-list" id="panel-list">
+                <li>TikTok Business Center &amp; Ad Account verification alignment</li>
+                <li>TikTok Pixel + Events API server-side conversion tracking</li>
+                <li>Weekly 4-variant creative testing &amp; hook performance breakdown</li>
+                <li>Automated rules for CPA protection and scaling winners</li>
+              </ul>
+            </div>
+            <div class="panel-metrics">
+              <div class="pm-card">
+                <span>Launch Timeline</span>
+                <strong id="panel-timeline">5–7 Business Days</strong>
+              </div>
+              <div class="pm-card">
+                <span>Reporting Cadence</span>
+                <strong id="panel-reporting">Weekly Live ROAS</strong>
+              </div>
+              <div class="pm-card">
+                <span>Primary KPI</span>
+                <strong id="panel-kpi">CPA &amp; Blended ROAS</strong>
+              </div>
+              <a href="#contact" class="pill-cta pill-cta-blue">Get This Proposal</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LIGHT SECTION: BENTO GRID (#ffffff — "And so much more.") -->
+    <section id="more" class="section-more" data-anim-scroll-group="More">
+      <div class="container">
+        <div class="section-header reveal-stagger">
+          <p class="section-eyebrow-light">Agency Standards</p>
+          <h2 class="section-headline-light">Everything you need in a partner. And so much more.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-item reveal-stagger">
+            <h3>Transparent Media Buying</h3>
+            <p>You retain full ownership of your ad accounts, pixels, and historical conversion data at all times.</p>
+          </div>
+          <div class="bento-item reveal-stagger">
+            <h3>Landing Page Audits</h3>
+            <p>Every proposal includes mobile speed, trust-signal, and checkout friction recommendations.</p>
+          </div>
+          <div class="bento-item reveal-stagger">
+            <h3>Policy &amp; Compliance</h3>
+            <p>Strict pre-launch review against TikTok, Google, and Meta advertising policies to prevent disapprovals.</p>
+          </div>
+          <div class="bento-item reveal-stagger">
+            <h3>Custom Creative Briefs</h3>
+            <p>Actionable shot-by-shot scripts and visual direction tailored for your editors or UGC creators.</p>
+          </div>
+          <div class="bento-item reveal-stagger">
+            <h3>Local &amp; Global Scaling</h3>
+            <p>Campaign structures built for Bangladesh e-commerce as well as international USD markets.</p>
+          </div>
+          <div class="bento-item reveal-stagger">
+            <h3>Direct Communication</h3>
+            <p>Work directly with our lead media strategists—no middlemen, no opaque agency markups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VERIFIED CREDENTIALS SECTION CARD (#ffffff with #f5f5f7 28px-rounded card) -->
+    <section id="verified" class="section-card-wrap" data-anim-scroll-group="Verified">
+      <div class="container">
+        <div class="apple-section-card reveal-tween" data-anim-tween>
+          <div class="card-split">
+            <div>
+              <p class="section-eyebrow-light">Official Verification</p>
+              <h2 class="section-headline-light">Verified Business Credentials.</h2>
+              <p class="section-lead-light">
+                <strong>Max Social Solution</strong> is a legally registered proprietorship in Bangladesh.
+                All business details below are verified for ad platform compliance, TikTok Business Center,
+                and Google Ads Advertiser Verification.
+              </p>
+            </div>
+
+            <dl class="verified-dl">
+              <div>
+                <dt>Legal Business Name</dt>
+                <dd>Max Social Solution</dd>
+              </div>
+              <div>
+                <dt>Proprietor</dt>
+                <dd>Md Ziarul</dd>
+              </div>
+              <div>
+                <dt>Ownership Type</dt>
+                <dd>Individual (Proprietorship)</dd>
+              </div>
+              <div>
+                <dt>Trade Licence No.</dt>
+                <dd>1731821830</dd>
+              </div>
+              <div>
+                <dt>BIN / VAT Registration</dt>
+                <dd>007384693-1305</dd>
+              </div>
+              <div>
+                <dt>Google Ads MCC</dt>
+                <dd>424-222-9358</dd>
+              </div>
+              <div>
+                <dt>Registered Address</dt>
+                <dd>Sreeramsee, Sriramsi-3065, Jagannathpur, Sunamganj, Bangladesh</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. REQUEST PROPOSAL / CONTACT CARD (#ffffff with #f5f5f7 28px-rounded card) -->
+    <section id="contact" class="section-card-wrap" data-anim-scroll-group="Contact">
+      <div class="container">
+        <div class="apple-section-card reveal-tween" data-anim-tween>
+          <div class="card-split">
+            <div>
+              <p class="section-eyebrow-light">Start Your Campaign</p>
+              <h2 class="section-headline-light">Request a Custom Ad Proposal.</h2>
+              <p class="section-lead-light">
+                Share your target platform and goals. We’ll prepare a structured media plan and
+                budget proposal tailored to your business.
+              </p>
+              <ul class="contact-details">
+                <li><strong>Email:</strong> <a href="mailto:mdziarul3939@gmail.com">mdziarul3939@gmail.com</a></li>
+                <li><strong>Phone:</strong> <a href="tel:+8801756492480">+880 1756-492480</a></li>
+                <li><strong>Location:</strong> Sreeramsee, Sriramsi-3065, Jagannathpur, Sunamganj, Bangladesh</li>
+                <li><strong>Hours:</strong> Saturday – Thursday, 10:00 AM – 7:00 PM (BST)</li>
+              </ul>
+            </div>
+
+            <form class="proposal-form" id="proposal-form">
+              <label>
+                <span>Full Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Business Email</span>
+                <input type="email" name="email" placeholder="you@company.com" required />
+              </label>
+              <label>
+                <span>Primary Platform</span>
+                <select name="platform">
+                  <option>TikTok Ads Proposal</option>
+                  <option>Google Ads (Search / PMax) Proposal</option>
+                  <option>Meta Ads Proposal</option>
+                  <option>Multi-Platform Growth Proposal</option>
+                </select>
+              </label>
+              <label>
+                <span>Project &amp; Monthly Budget Goals</span>
+                <textarea name="message" rows="3" placeholder="Briefly describe your product, website, and target monthly ad spend..." required></textarea>
+              </label>
+              <button type="submit" class="pill-cta pill-cta-blue">Send Proposal Request</button>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
+  <!-- Apple-style Minimal Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Max Social Solution</strong>
-        <p>Sreeramsee, Sriramsi-3065, Jagannathpur, Sunamganj, Bangladesh</p>
-        <p>Email: mdziarul3939@gmail.com | Phone: +880 1756-492480</p>
+    <div class="container">
+      <div class="footer-notes">
+        <p>
+          <strong>Max Social Solution</strong> • Registered Digital Marketing &amp; Paid Media Agency •
+          Sreeramsee, Sriramsi-3065, Jagannathpur, Sunamganj, Bangladesh
+        </p>
       </div>
-      <div class="footer-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="#contact">Contact</a>
+      <div class="footer-bar">
+        <span>Copyright &copy; 2026 Max Social Solution. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="#privacy" data-modal="privacy-modal">Privacy Policy</a>
+          <a href="#terms" data-modal="terms-modal">Terms of Service</a>
+          <a href="privacy.html">Legal Page</a>
+        </div>
       </div>
-    </div>
-    <div class="container footer-bottom">
-      <span>&copy; 2026 Max Social Solution. All rights reserved.</span>
     </div>
   </footer>
+
+  <!-- Single-Page Legal Modals -->
+  <div class="legal-modal" id="privacy-modal" hidden>
+    <div class="legal-modal-card">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h2>Privacy Policy</h2>
+      <p>Effective Date: December 18, 2026</p>
+      <p>
+        Max Social Solution respects your privacy. Information submitted through
+        <strong>maxsocialsolution.site</strong> (such as your name, email, and project details) is used
+        strictly to prepare advertising proposals and communicate regarding agency services.
+      </p>
+      <p>
+        Contact: <a href="mailto:mdziarul3939@gmail.com">mdziarul3939@gmail.com</a> | +880 1756-492480
+      </p>
+    </div>
+  </div>
+
+  <div class="legal-modal" id="terms-modal" hidden>
+    <div class="legal-modal-card">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h2>Terms of Service</h2>
+      <p>Effective Date: December 18, 2026</p>
+      <p>
+        By accessing <strong>maxsocialsolution.site</strong>, you agree that all agency proposals,
+        creative frameworks, and media strategies remain subject to mutually agreed client scopes
+        and platform advertising policies (TikTok, Google, Meta).
+      </p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
